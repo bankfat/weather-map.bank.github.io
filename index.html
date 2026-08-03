@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>world weather map</title>
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<link rel="stylesheet" href="cs.css">
+
+</head>
+<body>
+
+<h1>🌍 แผนที่สภาพอากาศโลก</h1>
+
+<div class="search">
+<form onsubmit="searchPlace(); return false;">
+<input
+type="text"
+id="search"
+placeholder="ค้นหาจังหวัด เช่น Bangkok, Chiang Mai">
+
+<button onclick="searchPlace()">
+ค้นหา
+</button>
+</form>
+</div>
+
+<div id="map"></div>
+
+<div class="card">
+
+<h2>ข้อมูลสภาพอากาศ</h2>
+
+<p>จังหวัด :
+<span id="city">-</span></p>
+
+<p>อุณหภูมิ :
+<span id="temp">-</span> °C</p>
+
+<p>ความชื้น :
+<span id="humidity">-</span>%</p>
+
+<p>ความเร็วลม :
+<span id="wind">-</span> km/h</p>
+
+<p>สภาพอากาศ :
+<span id="weather">-</span></p>
+
+<p>หมายเลขไอพีของผู้ใช้ : <span id="ip">กำลังโหลด...</span></p>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="js.js"></script>
+
+</body>
+</html>
